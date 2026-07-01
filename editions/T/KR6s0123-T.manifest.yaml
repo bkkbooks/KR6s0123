@@ -1,0 +1,128 @@
+canonical_identifier: bkk:krp/KR6s0123/T/v1
+canonical_location: https://kanripo.org/bkk/KR6s0123/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 錄外經等目錄
+  identifiers:
+    krp: KR6s0123
+    cbeta: T55n2175
+    cbeta_old_id: T55n2175
+    authorityid: CA0002129
+    json_key: T2175
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2175.xml
+    old_id: T55n2175
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6s0123_000-T.yaml, hash: 'sha256:e55b921a830e51f173bd4f5e8b92a388cb407fb46db2d7626a5085a18fe28e43'}
+  - {seq: 1, filename: KR6s0123_001-T.yaml, hash: 'sha256:568380d08afbbf9ef0053dc7591289742a6adbd35567c8d8849dd984a175bb38'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6s0123_000-T.markers.yaml, hash: 'sha256:34b271e0a8e7f28091dc72be64e6a2272174168d17fe032a27256ab1029de79c'}
+  - {seq: 1, role: markers, filename: assets/KR6s0123_001-T.markers.yaml, hash: 'sha256:d26f1482dded2d0901d5a0645c6365c56bffd62f521d1635537f175e1fee1792'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1231
+  label: 錄外經等目錄
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 請來錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-2
+    span:
+    - body
+    - 187
+    - 187
+  label: 常曉錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-3
+    span:
+    - body
+    - 310
+    - 310
+  label: 惠運錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-4
+    span:
+    - body
+    - 520
+    - 520
+  label: 禪林錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-5
+    span:
+    - body
+    - 975
+    - 975
+  label: 目錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-6
+    span:
+    - body
+    - 996
+    - 996
+  label: 他宗三家
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-7
+    span:
+    - body
+    - 1000
+    - 1000
+  label: 最澄錄外（缺）
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-8
+    span:
+    - body
+    - 1004
+    - 1004
+  label: 圓仁錄外
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6s0123_T_001-mulu-9
+    span:
+    - body
+    - 1082
+    - 1082
+  label: 圓珍錄外
+  type: mulu
+  level: 1
+hash: sha256:d2d20e26689947bdb7d742f0844fe60d642798e00d707e8c4c194531efbf075d

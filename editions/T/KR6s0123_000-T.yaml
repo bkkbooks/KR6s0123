@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6s0123/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 錄外經等目錄
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T55/T55n2175.xml
+    old_id: T55n2175
+hash: sha256:e55b921a830e51f173bd4f5e8b92a388cb407fb46db2d7626a5085a18fe28e43
