@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6s0123/v1
 canonical_location: https://kanripo.org/bkk/KR6s0123/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 錄外經等目錄
   identifiers:
@@ -25,10 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6s0123_000.yaml, hash: 'sha256:e55b921a830e51f173bd4f5e8b92a388cb407fb46db2d7626a5085a18fe28e43'}
-  - {seq: 1, filename: KR6s0123_001.yaml, hash: 'sha256:568380d08afbbf9ef0053dc7591289742a6adbd35567c8d8849dd984a175bb38'}
+  - {seq: 1, filename: KR6s0123_001.yaml, hash: 'sha256:05055f7bd8db57c28f6757825744f394fe65b45bbb41235a1dd821145e9b48c3'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6s0123_000.markers.yaml, hash: 'sha256:e6630981edbabbe59e37251e68c94fc14d9ccfd48a17952623820e7b66793fb5'}
-  - {seq: 1, role: markers, filename: assets/KR6s0123_001.markers.yaml, hash: 'sha256:a5f03f2238dde40241f3a0f1b1140c7c4a6919ac1956c5addf374baae8e22499'}
+  - {seq: 1, role: markers, filename: assets/KR6s0123_001.markers.yaml, hash: 'sha256:600e29d84a3541ad9436603d97858a111062154d47be78948f69c4f513fee6e3'}
 table_of_contents:
 - ref:
     seq: 1
@@ -130,4 +130,7 @@ table_of_contents:
   label: 圓珍錄外
   type: mulu
   level: 1
-hash: sha256:288e3bb760309b3f959fb4e1eff4a8599b85d5ef0a7cf2f1fdeeb9f5ac8ad1a2
+hash: sha256:50c8c14d9a0884dd97258127a019c0d6fdc27fd43f33e4321a4f26ea139ab4e6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
